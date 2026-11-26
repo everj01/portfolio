@@ -585,6 +585,10 @@
           "nombre": "Angular",
           "nivel": "avanzado"
         },
+         {
+          "nombre": "Vue",
+          "nivel": "avanzado"
+        },
         {
           "nombre": "Next JS",
           "nivel": "avanzado"
