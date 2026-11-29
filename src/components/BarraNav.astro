@@ -93,12 +93,12 @@ import { enlacesNav } from "../data/datos";
     </div>
 
     {/* ---------- Barra de progreso ---------- */}
-    <span
+    <!-- <span
       id="navbar-progress"
       class="pointer-events-none absolute inset-x-3 bottom-0 h-px origin-left scale-x-0 rounded-full bg-gradient-to-r from-transparent via-accent to-transparent opacity-0 transition-opacity duration-500"
       aria-hidden="true"
     >
-    </span>
+    </span> -->
   </nav>
 
   {/* ---------- Menu móvil ---------- */}
@@ -137,7 +137,7 @@ import { enlacesNav } from "../data/datos";
   const boton = document.getElementById("navbar-toggle");
   const menu = document.getElementById("navbar-menu");
   const marca = document.getElementById("navbar-brand");
-  const progreso = document.getElementById("navbar-progress");
+  // const progreso = document.getElementById("navbar-progress");
   const pastilla = document.getElementById("navbar-indicator");
 
   const enlaces = Array.from(
@@ -231,12 +231,12 @@ import { enlacesNav } from "../data/datos";
     nav?.classList.toggle("is-scrolled", y > 24);
 
     // Progreso
-    if (progreso) {
-      const maximo = document.documentElement.scrollHeight - window.innerHeight;
-      const avance = maximo > 0 ? Math.min(y / maximo, 1) : 0;
-      progreso.style.transform = `scaleX(${avance})`;
-      progreso.style.opacity = y > 24 ? "1" : "0";
-    }
+    // if (progreso) {
+    //   const maximo = document.documentElement.scrollHeight - window.innerHeight;
+    //   const avance = maximo > 0 ? Math.min(y / maximo, 1) : 0;
+    //   progreso.style.transform = `scaleX(${avance})`;
+    //   progreso.style.opacity = y > 24 ? "1" : "0";
+    // }
 
     // Seccion activa: la ultima que ya paso la linea de referencia
     const linea = y + margenNav() + window.innerHeight * 0.2;

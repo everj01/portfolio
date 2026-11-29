@@ -236,6 +236,38 @@
     },
     {
       "visible": true,
+      "titulo": "Kanban Emet",
+      "rol": "Full Stack",
+      "anio": "2026",
+      "descripcion": "Tablero Kanban web para organizar tareas en tableros, columnas y tarjetas, con arrastrar y soltar.",
+      "resumen": "Aplicación web tipo Trello para organizar el trabajo en tableros personales. Cada usuario se registra, crea sus tableros y gestiona columnas y tarjetas que puede reordenar con arrastrar y soltar, con descripción y fecha límite. El frontend está hecho con Vue 3 y se comunica con una API REST en Laravel protegida con tokens de Sanctum. Los datos se guardan en SQLite.",
+      "puntosClave": [
+        "Registro e inicio de sesión con autenticación por tokens (Laravel Sanctum).",
+        "Múltiples tableros por usuario, cada uno aislado: nadie accede a tableros ajenos.",
+        "Columnas y tarjetas reordenables con arrastrar y soltar, guardadas en una sola transacción.",
+        "Tarjetas con descripción y fecha límite, con aviso visual cuando están vencidas.",
+        "API REST con pruebas automatizadas en PHPUnit."
+      ],
+      "imagenes": [
+        "kanban/01.png",
+        "kanban/02.png",
+        "kanban/03.png"
+      ],
+      "tecnologias": [
+        "Vue 3",
+        "Vite",
+        "Pinia",
+        "Laravel",
+        "Laravel Sanctum",
+        "SQLite",
+        "PHPUnit"
+      ],
+      "urlGithub": "https://github.com/everj01/web-kanban-emet",
+      "urlDemo": "",
+      "esPrivado": false
+    },
+    {
+      "visible": true,
       "titulo": "MM Sublimados",
       "rol": "Frontend",
       "anio": "2026",
@@ -585,7 +617,7 @@
           "nombre": "Angular",
           "nivel": "avanzado"
         },
-         {
+        {
           "nombre": "Vue",
           "nivel": "avanzado"
         },
