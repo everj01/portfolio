@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/certificados",
+      "destination": "https://drive.google.com/file/d/11mRljqdD5qhyGbRn9T88UNSd64M5NuXg/view?usp=sharing",
+      "permanent": false
+    }
+  ]
+}
