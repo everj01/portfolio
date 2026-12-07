@@ -478,12 +478,12 @@
         "control/09.png"
       ],
       "tecnologias": [
-        "CodeIgniter",
+        "Laravel",
         "JavaScript",
         "Spring Boot",
         "Bootstrap 5",
         "SQL Server",
-        "Alpine.js",
+        "React",
         "Tailwind CSS"
       ],
       "urlGithub": "",
