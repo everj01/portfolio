@@ -561,7 +561,7 @@
     {
       "empresa": "Sol Security S.A.C. (antes Solmar Security)",
       "rol": "Analista de Sistemas",
-      "periodo": "Ago 2023 - Sep 2026",
+      "periodo": "Ago 2023 - Jul 2026",
       "puntos": [
         "Migré módulos de sistemas legados (VB.NET, PowerBuilder) hacia Laravel y Java, rediseñando la lógica de negocio sobre una arquitectura API REST.",
         "Optimicé procedimientos almacenados e índices en SQL Server, mejorando los tiempos de respuesta en módulos con alto volumen de información.",
